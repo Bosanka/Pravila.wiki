@@ -21,16 +21,21 @@ Molimo sve posjetioce da se pridržavaju ovih pravila!
 4. Zabranjeno je postavljanje svakog tipa Porno sadržaja
 5. Reklamiranje nije dozvoljeno 
 6. Pjesma može biti duga 6 minuta
-7. Ukoliko ima 10 MEH-ova na pjesmi,pjesma se skipuje!
+7. Ukoliko ima 7 MEH-ova na pjesmi,pjesma se skipuje!
 
-
+Svako konstantno nepoštovanje pravila sobe,kažnjavati će se Banom Administratora!
 ============================================
 
 MOGUĆNOSTI:
 1. Automatski se Woot ili Grab pesma
 2. Uredite izgled četa ili ubacujete sopstvene teme sobe
-3. Postavite i date doznanja ostalima da ste zauzeti a da niste pristuni na čatu
+3. Postavite i dajte doznanja ostalima da ste zauzeti,a da niste pristuni na četu
 4. Ubacujete posebne smajlije, itd.
+
+Link za skidanje RCS-a:
+https://rcs.radiant.dj/
+Ovaj program ima mnogo prednosti i samim tim,zabava na plugu je interesantnija!
+Program omogućava postavke kao što su : AutoWoot,AutoGrab,AutoJoin,AutoLeave,Pozadine,Boje četa i mnoge druge.
 
 
 ============================================
