@@ -26,6 +26,16 @@ Molimo sve posjetioce da se pridržavaju ovih pravila!
 
 ============================================
 
+MOGUĆNOSTI:
+1. Automatski se Woot ili Grab pesma
+2. Uredite izgled četa ili ubacujete sopstvene teme sobe
+3. Postavite i date doznanja ostalima da ste zauzeti a da niste pristuni na čatu
+4. Ubacujete posebne smajlije, itd.
+
+
+============================================
+
+
 ADMINISTRATORI SOBE : 
 
 - eminazquader (vlasnik)
