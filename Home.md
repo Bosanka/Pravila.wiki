@@ -1,7 +1,7 @@
 PRAVILA I NAPOMENE • PRAVILA I NAPOMENE • PRAVILA I NAPOMENE •
 
 
-============================================
+===========================================
 
 
 Želimo prije svega da se zahvalimo na vašoj posjeti i što ste baš nas odabrali da zajedno puštamo muziku i da se zajedno družimo i zabavljamo!
@@ -24,7 +24,7 @@ Molimo sve posjetioce da se pridržavaju ovih pravila!
 7. Ukoliko ima 10 MEH-ova na pjesmi,pjesma se skipuje!
 
 
-==============================================
+============================================
 
 ADMINISTRATORI SOBE : 
 
