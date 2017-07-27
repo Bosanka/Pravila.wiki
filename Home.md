@@ -33,9 +33,9 @@ MOGUĆNOSTI:
 4. Ubacujete posebne smajlije, itd.
 
 Link za skidanje RCS-a:
-https://rcs.radiant.dj/
-Ovaj program ima mnogo prednosti i samim tim,zabava na plugu je interesantnija!
-Program omogućava postavke kao što su : AutoWoot,AutoGrab,AutoJoin,AutoLeave,Pozadine,Boje četa i mnoge druge.
+- https://rcs.radiant.dj/
+- Ovaj program ima mnogo prednosti i samim tim,zabava na plugu je interesantnija!
+- Program omogućava postavke kao što su : AutoWoot,AutoGrab,AutoJoin,AutoLeave,Pozadine,Boje četa i mnoge druge.
 
 
 ============================================
