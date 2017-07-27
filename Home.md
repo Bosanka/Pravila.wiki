@@ -1,14 +1,14 @@
 PRAVILA I NAPOMENE • PRAVILA I NAPOMENE • PRAVILA I NAPOMENE • PRAVILA I NAPOMENE • PRAVILA I NAPOMENE
 
 
-======================================================================================================
+===========================================================================
 
 
 Želimo prije svega da se zahvalimo na vašoj posjeti i što ste baš nas odabrali da zajedno puštamo muziku i da se zajedno družimo i zabavljamo!
 Svi ste dobrodošli!
 
 
-======================================================================================================
+============================================================================
 
 
 Pravila !
@@ -28,11 +28,11 @@ Molimo sve posjetioce da se pridržavaju ovih pravila!
 
 ADMINISTRATORI SOBE : 
 
-eminazquader (vlasnik)
-eminazquader (Administrator/CO-Osnivač sajta)
+- eminazquader (vlasnik)
+- eminazquader (Administrator/CO-Osnivač sajta)
 
 Managers (menadžeri)
-meriii
+- meriii
 
 Bouncers (izbacivači)
 x
