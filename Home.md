@@ -50,7 +50,7 @@ Managers (menadžeri)
 - meriii
 - DJNesha
 Bouncers (izbacivači)
-x
+- Ajdin97
 
 
 
