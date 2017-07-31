@@ -48,7 +48,7 @@ ADMINISTRATORI SOBE :
 
 Managers (menadžeri)
 - meriii
-
+- DJNesha
 Bouncers (izbacivači)
 x
 
