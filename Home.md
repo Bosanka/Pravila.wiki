@@ -43,15 +43,16 @@ Link za skidanje RCS-a:
 
 ADMINISTRATORI SOBE : 
 
-- eminazquader (vlasnik)
-- eminazquader (Administrator/CO-Osnivač sajta)
+- Bosanka (vlasnik)
+- Bosanka (Administrator/CO-Osnivač sajta)
 
 Managers (menadžeri)
-- meriii
-- DJNesha
+- Ledena Kraljica
+- Моряк 
 
 Bouncers (izbacivači)
 - Ajdin97
+- Linkin' Park
 
 
 
