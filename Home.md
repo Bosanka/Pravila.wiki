@@ -21,7 +21,8 @@ Molimo sve posjetioce da se pridržavaju ovih pravila!
 4. Zabranjeno je postavljanje svakog tipa Porno sadržaja
 5. Reklamiranje nije dozvoljeno 
 6. Pjesma može biti duga 6 minuta
-7. Ukoliko ima 7 MEH-ova na pjesmi,pjesma se skipuje!
+7. Dopušteno je puštanje svih žanrova muzike,osim turbo folka i narodnjaka.
+8. Ukoliko ima 7 MEH-ova na pjesmi,pjesma se skipuje!
 
 Svako konstantno nepoštovanje pravila sobe,kažnjavati će se Banom Administratora!
 ============================================
