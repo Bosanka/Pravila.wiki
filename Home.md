@@ -49,7 +49,7 @@ ADMINISTRATORI SOBE :
 - Ledena kraljica
 
 Managers (menadžeri)
-- Моряк 
+- 
 
 Bouncers (izbacivači)
 - Ajdin97
