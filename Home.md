@@ -49,11 +49,12 @@ ADMINISTRATORI SOBE :
 - Ledena kraljica
 
 Managers (menadžeri)
-- 
+- A.l Tom
 
 Bouncers (izbacivači)
-- Ajdin97
-
+- Emphino
+- Linkin Park '99
+- ДС1989 
 
 
 
